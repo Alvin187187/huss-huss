@@ -1,0 +1,12 @@
+# Local app data can contain account and marketplace information.
+rtu_marketplace.sqlite3
+rtu_marketplace.sqlite3-shm
+rtu_marketplace.sqlite3-wal
+
+# Python runtime artifacts and local troubleshooting logs.
+__pycache__/
+*.py[cod]
+*.log
+
+# Tcl/Tk libraries copied only for the bundled development runtime.
+.runtime-tcl/
